@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Photo Feed</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <style>
+     body {
+      background-color: #fafafa;
+     }
+     .navbar {
+      background-color: #fff;
+      border-bottom: 1px solid #dbdbdb;
+    }
+
+    .navbar-brand {
+      font-size: 1.5rem;
+      font-weight: 500;
+      color: #000;
+      letter-spacing: -0.5px;
+    }
+
+    /* Right side of header */
+    .navbar-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .create-btn {
+      background-color: #0095f6;
+      border: none;
+      color: white;
+      font-weight: 600;
+      border-radius: 6px;   padding: 6px 14px;
+      font-size: 0.9rem;
+    }
+
+    .settings-btn {
+      background-color: #fff;
+      border: 1px solid #dbdbdb;
+      color: #262626;
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 1.1rem;
+    }
+
+    /* Grid toggle icons (centered above images) */
+    .view-toggle {
+      text-align: center;
+      margin-top: 25px;
+    }
+    .view-toggle i {
+      color: #262626;
+      margin: 0 10px;
+      font-size: 1rem;
+    }
+
+    /* Image Grid */
+    .grid-container {
+      max-width: 950px;
+      margin: 25px auto 50px;
+    }
+
+    .grid-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 1/1;
+    }
+  </style>
+</head>
+<body>
+    <!--Encabezado-->
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <i class="fa-brands fa-instagram"></i>
+          <a class="navbar-brand" href="#">Instagram</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+            </button>
+            
+       <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+        </ul>
+       </div>
+       <div>
+        <button class="create-btn">Create a new post</button>
+        <button class="settings-btn"><i class="fa-solid fa-gear"></i></button>
+       </div>
+       
+       </div>
+    </nav>
+    <div class="view-toggle">
+    <i class="fa-solid fa-table-cells"></i>
+    <i class="fa-regular fa-square"></i>
+  </div>
+    <!--grid-->
+    <div class="grid-container">
+    <div class="row g-1">
+      <div class="col-md-4 col-12"><img src="https://images.unsplash.com/photo-1558788353-f76d92427f16" alt="dog"></div>
+      <div class="col-md-4 col-12"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e" alt="people"></div>
+      <div class="col-md-4 col-12"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e" alt="city"></div>
+
+      <div class="col-md-4 col-12"><img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="smiling woman"></div>
+      <div class="col-md-4 col-12"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34" alt="eiffel tower"></div>
+      <div class="col-md-4 col-12"><img src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d" alt="soccer"></div>
+
+      <div class="col-md-4 col-12"><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e" alt="family"></div>
+      <div class="col-md-4 col-12"><img src="https://images.unsplash.com/photo-1504805572947-34fad45aed93" alt="code"></div>
+      <div class="col-md-4 col-12"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="students"></div>
+    </div>
+  </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
